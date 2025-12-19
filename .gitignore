@@ -69,3 +69,11 @@ lerna-debug.log*
 
 # OS files
 Thumbs.db
+
+# Large files - exclude from Git
+Backend/datasets/*.csv
+Backend/*.joblib
+Backend/best_phishing_model.joblib
+
+# Keep directory structure
+!Backend/datasets/.gitkeep
